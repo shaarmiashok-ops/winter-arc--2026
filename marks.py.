@@ -15,4 +15,42 @@ elif average >= 75:
 elif average >= 50:
     grade = "B"
 else:
+    grade = "Fail"Day 2: SHIP IT (110 points), due today by 8 p.m.
+
+1. Create a GitHub account, build one small program, and upload it with at least 4 commits (a commit is a saved version).
+
+a. Set up GitHub
+
+• Sign up at github.com using your real name.
+• Click + → New repository, name it winter-arc-2026, choose Public, tick Add a README, then click Create.
+
+b. Write the program in 3 parts
+
+Click Add file → Create new file and name it marks.py. Paste Part 1 and click Commit changes.
+
+# Part 1: input
+name = input("Your name: ")
+marks = []
+for i in range(1, 6):
+    marks.append(float(input(f"Marks for subject {i} (out of 100): ")))
+
+Click the pencil icon ✏️, add Part 2 below it, and commit.
+
+# Part 2: calculation
+total = sum(marks)
+average = total / 5
+
+if average >= 90:
+    grade = "O"
+elif average >= 75:
+    grade = "A"
+elif average >= 50:
+    grade = "B"
+else:
     grade = "Fail"
+
+# Part 3: result
+print("Name:", name)
+print("Total:", total)
+print("Average:", average)
+print("Grade:", grade)
