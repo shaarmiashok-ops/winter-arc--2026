@@ -1,5 +1,4 @@
-
-# Part 1: input
+# Part 1: input 
 name = input("Your name: ")
 marks = []
 for i in range(1, 6):
